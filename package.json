@@ -1,0 +1,28 @@
+{
+  "name": "ink-duel",
+  "version": "1.0.0",
+  "description": "Ink-wash badminton in the browser, built with three.js and WebGPU",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "e2e": "playwright test",
+    "assets": "/Applications/Blender.app/Contents/MacOS/Blender -b --python-exit-code 1 -P tools/blender/build_characters.py"
+  },
+  "type": "module",
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/three": "^0.188.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  }
+}

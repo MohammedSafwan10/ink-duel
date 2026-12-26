@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <link rel="icon" href="data:,">
+  <title>Ink Duel: badminton</title>
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="veil"></div>
+  <div id="score">You <b id="you">0</b> — <b id="them">0</b> Rival</div>
+  <div id="incoming">INCOMING</div>
+  <div id="banner" role="status"></div>
+  <div id="grade"></div>
+  <div id="touch">
+    <div id="stick"><div class="ring"><div class="knob"></div></div></div>
+    <div id="shots">
+      <button data-shot="clear">Clear</button>
+      <button data-shot="drop">Drop</button>
+      <button data-shot="smash">Smash</button>
+      <button data-dash>Dash</button>
+    </div>
+  </div>
+  <button id="mute">Sound on</button>
+  <div id="menu" hidden>
+    <h1>Ink <span>Duel</span></h1>
+    <p id="result">Don't let the shuttle land on your side. First to 7.</p>
+    <p><small>Move: WASD or arrows · Dash: Shift · Clear: J or Space · Smash: K · Drop: L<br>Hold a direction as you hit to aim. Press when the closing circle turns red for a perfect hit.</small></p>
+    <button id="play">Start duel</button>
+    <a href="studio.html">Character studio</a>
+  </div>
+  <div id="loading">Grinding the ink…</div>
+  <script type="module" src="/src/game/main.ts"></script>
+</body>
+</html>
