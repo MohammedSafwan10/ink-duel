@@ -27,5 +27,4 @@ Sources: three.js TSL and WebGPU docs, https://quaternius.com/packs/universalani
 https://docs.colyseus.io/netcode
 
 ## Next: online 2 player
-`src/core/match.ts` already takes two inputs per step and emits events. Put it in a Colyseus room
-(server authoritative), send inputs up, send snapshots down, and share a room link.
+See [multiplayer-plan.md](multiplayer-plan.md).

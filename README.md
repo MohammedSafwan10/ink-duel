@@ -4,7 +4,7 @@ Badminton in the browser, drawn like a sumi-e painting. Two duelists on a temple
 
 ![Ink Duel gameplay](docs/screenshot.jpg)
 
-You play against a bot. Online 2-player is not built yet.
+You play against a bot. Online 2-player is not built yet; see the [multiplayer plan](docs/multiplayer-plan.md).
 
 ## Run it
 
